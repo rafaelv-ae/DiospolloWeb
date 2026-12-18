@@ -10,10 +10,16 @@
 
 header{
     background-color: #C9A84C;
+    height: 200px;
 }
 main{
     background-color: #1A1025;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
 }
+
 footer{
     background-color: #6B3FA0;
+    
 }
