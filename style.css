@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.pagina{
+    display: grid;
+    grid-template-rows: 2fr 6fr 1fr;
+}
+
+header{
+    background-color: #C9A84C;
+}
+main{
+    background-color: #1A1025;
+}
+footer{
+    background-color: #6B3FA0;
+}
